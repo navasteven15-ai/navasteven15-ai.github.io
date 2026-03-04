@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Héroes de Nicaragua</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#e3f2fd;
+}
+
+/* CAJA DEL TÍTULO */
+.header-box{
+    width:90%;
+    max-width:900px;
+    margin:40px auto 20px auto;
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.header-box h1{
+    margin:0;
+    font-size:42px;
+    color:white;
+    letter-spacing:2px;
+}
+
+/* CONTENEDOR */
+.container{
+    width:95%;
+    max-width:1100px;
+    margin:auto;
+    padding-bottom:40px;
+}
+
+/* TARJETAS */
+.card{
+    display:flex;
+    align-items:center;
+    background:white;
+    margin:20px 0;
+    border-radius:20px;
+    overflow:hidden;
+    text-decoration:none;
+    color:black;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:35%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+    width:65%;
+}
+
+.card h2{
+    margin:0;
+    font-size:26px;
+    color:#1565c0;
+}
+
+.card p{
+    margin-top:10px;
+    font-size:16px;
+    color:#555;
+}
+
+/* RESPONSIVE PARA CELULARES */
+@media (max-width:768px){
+    .card{
+        flex-direction:column;
+    }
+
+    .card img{
+        width:100%;
+        height:220px;
+    }
+
+    .card-content{
+        width:100%;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-box">
+    <h1>Rescatando Historia</h1>
+</div>
+
+<div class="container">
+
+<a href="pag1.html" class="card">
+    <img src="Martha Navarro.jpeg" alt="Martha Navarro Mendoza">
+    <div class="card-content">
+        <h2>1.- Martha Navarro Mendoza</h2>
+        <p>Maestra de alfabetización destacada en Nicaragua.</p>
+    </div>
+</a>
+
+<a href="pag2.html" class="card">
+    <img src="pedro Pablo Gutierrez.png" alt="Pedro Pablo Gutiérrez">
+    <div class="card-content">
+        <h2>2.- Pedro Pablo Gutiérrez</h2>
+        <p>Figura destacada en la historia revolucionaria.</p>
+    </div>
+</a>
+
+<a href="pag3.html" class="card">
+    <img src="walter-mendoza.jpg" alt="Walter Mendoza Martínez">
+    <div class="card-content">
+        <h2>3.- Walter Mendoza Martínez</h2>
+        <p>Dirigente y militante del Frente Sandinista.</p>
+    </div>
+</a>
+
+</div>
+
+</body>
+</html>
